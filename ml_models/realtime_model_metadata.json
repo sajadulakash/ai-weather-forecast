@@ -1,0 +1,63 @@
+{
+  "trained_at": "2026-02-05T16:03:25.548128",
+  "num_samples": 5012,
+  "metrics": {
+    "train_mae": 0.8278522298842926,
+    "train_rmse": 1.0756151362506992,
+    "train_r2": 0.9885093921723044,
+    "test_mae": 1.788171357800158,
+    "test_rmse": 2.283669476076238,
+    "test_r2": 0.9461375479072182,
+    "cv_mae": 1.7692968832497686,
+    "cv_mae_std": 0.015680754229113098
+  },
+  "feature_importance": {
+    "humidity": 0.005693562754331282,
+    "pressure": 0.004693708611312068,
+    "wind_speed": 0.0053731280842112174,
+    "wind_direction": 0.005112189103132118,
+    "hour_sin": 0.0033339926455815895,
+    "hour_cos": 0.08718299482892176,
+    "day_sin": 0.023507161860377306,
+    "day_cos": 0.30043246764520354,
+    "city_encoded": 0.5593634895262193,
+    "month": 0.0025566811884651422,
+    "day_of_week": 0.0027506237522447042
+  },
+  "city_mapping": {
+    "Singapore": 0,
+    "Tokyo": 1,
+    "Sydney": 2,
+    "London": 3,
+    "New York": 4,
+    "Dubai": 5,
+    "Mumbai": 6,
+    "Paris": 7,
+    "london": 8,
+    "sydney": 9,
+    "dhaka": 10,
+    "perth": 11,
+    "melbourne": 12
+  },
+  "weather_mapping": {
+    "Clear": 0,
+    "Clouds": 1,
+    "Rain": 2,
+    "Snow": 3,
+    "Mist": 4,
+    "Fog": 5
+  },
+  "feature_columns": [
+    "humidity",
+    "pressure",
+    "wind_speed",
+    "wind_direction",
+    "hour_sin",
+    "hour_cos",
+    "day_sin",
+    "day_cos",
+    "city_encoded",
+    "month",
+    "day_of_week"
+  ]
+}
